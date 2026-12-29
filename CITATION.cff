@@ -1,0 +1,32 @@
+cff-version: 1.2.0
+message: "If you use Maurer Rose Lab in teaching or research, please cite this software and the original mathematical reference."
+type: software
+title: "Maurer Rose Lab"
+authors:
+  - family-names: "Sordo Martínez"
+    given-names: "Pedro"
+    affiliation: "Independent"
+version: "1.0.0"
+date-released: "2026-12-29"
+license: "AGPL-3.0-or-later"
+repository-code: "https://github.com/amurlaniakea/maurer-rose-lab-2"
+url: "https://amurlaniakea.github.io/maurer-rose-lab-2/"
+keywords:
+  - Maurer rose
+  - rose curve
+  - polar coordinates
+  - mathematical visualization
+  - mathematics education
+references:
+  - type: article
+    authors:
+      - family-names: "Maurer"
+        given-names: "Peter M."
+    title: "A Rose is a Rose..."
+    journal: "The American Mathematical Monthly"
+    year: 1987
+    volume: "94"
+    issue: "7"
+    start: "631"
+    end: "645"
+    doi: "10.2307/2322215"

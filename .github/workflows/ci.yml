@@ -1,0 +1,30 @@
+# SPDX-License-Identifier: AGPL-3.0-or-later
+# Copyright (C) 2026 Pedro Sordo Martínez <amurlaniakea@gmail.com>
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Tests (node --test)
+        run: node --test tests/*.test.js
+      - name: License check (LICENSE verbatim FSF, 661 lineas)
+        run: |
+          [ "$(wc -l < LICENSE)" -eq 661 ]
+          [ "$(grep -c 'any later version' LICENSE)" -ge 1 ]
+          echo "0d96a4ff68ad6d4b6f1f30f713b18d5184912ba8dd389f86aa7710db079abcb0  LICENSE" | sha256sum -c -
+      - name: Author check (tilde)
+        run: |
+          ! grep -rn "Pedro Sordo Mart[i]nez" . --exclude-dir=.git

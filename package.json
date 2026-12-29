@@ -1,0 +1,14 @@
+{
+  "name": "maurer-rose-lab-2",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Self-contained trilingual Maurer rose visual laboratory",
+  "license": "AGPL-3.0-or-later",
+  "author": "Pedro Sordo Martínez <amurlaniakea@gmail.com>",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "test": "node --test tests/*.test.js"
+  }
+}

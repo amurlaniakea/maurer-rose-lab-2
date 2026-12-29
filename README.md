@@ -29,26 +29,26 @@ La interfaz permite cambiar entre español, francés e inglés, y entre tema osc
 
 La curva polar base se define como:
 
-\[
+```math
 r(\theta)=\sin(n\theta)
-\]
+```
 
-Para la red de Maurer se muestrean 361 puntos, con \(k=0,\ldots,360\):
+Para la red de Maurer se muestrean 361 puntos, con $k=0,\ldots,360$:
 
-\[
+```math
 \theta_k = k\,d\,\frac{\pi}{180}, \qquad
 r_k = \sin(n\theta_k)
-\]
+```
 
 y se convierten a coordenadas cartesianas:
 
-\[
+```math
 x_k=r_k\cos(\theta_k), \qquad y_k=r_k\sin(\theta_k)
-\]
+```
 
-La aplicación conecta consecutivamente los puntos muestreados, formando 360 segmentos rectos. La rosa base se dibuja como una curva continua independiente. Para un entero positivo \(n\), la rosa tiene \(n\) pétalos si \(n\) es impar y \(2n\) si es par.
+La aplicación conecta consecutivamente los puntos muestreados, formando 360 segmentos rectos. La rosa base se dibuja como una curva continua independiente. Para un entero positivo $n$, la rosa tiene $n$ pétalos si $n$ es impar y $2n$ si es par.
 
-> Con valores decimales de \(d\), el último punto muestreado no tiene por qué coincidir exactamente con el primero. La evolución hipnótica aprovecha valores decimales para producir transiciones suaves.
+> Con valores decimales de $d$, el último punto muestreado no tiene por qué coincidir exactamente con el primero. La evolución hipnótica aprovecha valores decimales para producir transiciones suaves.
 
 ### Controles
 
@@ -58,7 +58,7 @@ La aplicación conecta consecutivamente los puntos muestreados, formando 360 seg
 - **Color:** neón cian/magenta, espectro arcoíris o fuego/dorado.
 - **Capas:** mostrar u ocultar la curva polar base.
 - **Trazo:** grosor de 0,5 a 2,5 px y opacidad de 10 a 100 %.
-- **Animación:** dibujado línea por línea y evolución hipnótica (incremento de \(d\) de 0,02° por fotograma y rotación gradual).
+- **Animación:** dibujado línea por línea y evolución hipnótica (incremento de $d$ de 0,02° por fotograma y rotación gradual).
 - **Exportación:** imagen PNG de 2400 × 2400 píxeles.
 
 ### Uso local
@@ -105,26 +105,26 @@ The interface supports Spanish, French and English, plus dark and light themes.
 
 The base polar curve is:
 
-\[
+```math
 r(\theta)=\sin(n\theta)
-\]
+```
 
-The Maurer network samples 361 points, for \(k=0,\ldots,360\):
+The Maurer network samples 361 points, for $k=0,\ldots,360$:
 
-\[
+```math
 \theta_k = k\,d\,\frac{\pi}{180}, \qquad
 r_k = \sin(n\theta_k)
-\]
+```
 
 The points are converted to Cartesian coordinates:
 
-\[
+```math
 x_k=r_k\cos(\theta_k), \qquad y_k=r_k\sin(\theta_k)
-\]
+```
 
-Consecutive samples are connected to form 360 straight segments. The base rose is drawn independently as a continuous curve. For a positive integer \(n\), the rose has \(n\) petals when \(n\) is odd and \(2n\) petals when it is even.
+Consecutive samples are connected to form 360 straight segments. The base rose is drawn independently as a continuous curve. For a positive integer $n$, the rose has $n$ petals when $n$ is odd and $2n$ petals when it is even.
 
-> With decimal values of \(d\), the last sampled point does not necessarily coincide exactly with the first. Hypnotic evolution uses decimal values to create smooth transitions.
+> With decimal values of $d$, the last sampled point does not necessarily coincide exactly with the first. Hypnotic evolution uses decimal values to create smooth transitions.
 
 ### Controls
 
@@ -134,7 +134,7 @@ Consecutive samples are connected to form 360 straight segments. The base rose i
 - **Color:** cyan/magenta neon, rainbow spectrum or fire/gold.
 - **Layers:** show or hide the base polar curve.
 - **Stroke:** thickness from 0.5 to 2.5 px and opacity from 10 to 100%.
-- **Animation:** line-by-line drawing and hypnotic evolution (increase \(d\) by 0.02° per frame and gradual rotation).
+- **Animation:** line-by-line drawing and hypnotic evolution (increase $d$ by 0.02° per frame and gradual rotation).
 - **Export:** 2400 × 2400 pixel PNG image.
 
 ### Run locally
@@ -181,26 +181,26 @@ L’interface est disponible en espagnol, français et anglais, avec des thèmes
 
 La courbe polaire de base est définie par :
 
-\[
+```math
 r(\theta)=\sin(n\theta)
-\]
+```
 
-Le réseau de Maurer échantillonne 361 points, pour \(k=0,\ldots,360\) :
+Le réseau de Maurer échantillonne 361 points, pour $k=0,\ldots,360$ :
 
-\[
+```math
 \theta_k = k\,d\,\frac{\pi}{180}, \qquad
 r_k = \sin(n\theta_k)
-\]
+```
 
 Les points sont convertis en coordonnées cartésiennes :
 
-\[
+```math
 x_k=r_k\cos(\theta_k), \qquad y_k=r_k\sin(\theta_k)
-\]
+```
 
-Les échantillons consécutifs sont reliés pour former 360 segments droits. La rose de base est dessinée séparément comme une courbe continue. Pour un entier positif \(n\), la rose possède \(n\) pétales si \(n\) est impair et \(2n\) pétales s’il est pair.
+Les échantillons consécutifs sont reliés pour former 360 segments droits. La rose de base est dessinée séparément comme une courbe continue. Pour un entier positif $n$, la rose possède $n$ pétales si $n$ est impair et $2n$ pétales s’il est pair.
 
-> Avec une valeur décimale de \(d\), le dernier point échantillonné ne coïncide pas nécessairement avec le premier. L’évolution hypnotique utilise ces valeurs décimales pour produire des transitions fluides.
+> Avec une valeur décimale de $d$, le dernier point échantillonné ne coïncide pas nécessairement avec le premier. L’évolution hypnotique utilise ces valeurs décimales pour produire des transitions fluides.
 
 ### Commandes
 
@@ -210,7 +210,7 @@ Les échantillons consécutifs sont reliés pour former 360 segments droits. La 
 - **Couleur :** néon cyan/magenta, spectre arc-en-ciel ou feu/doré.
 - **Couches :** afficher ou masquer la courbe polaire de base.
 - **Trait :** épaisseur de 0,5 à 2,5 px et opacité de 10 à 100 %.
-- **Animation :** tracé segment par segment et évolution hypnotique (augmentation de \(d\) de 0,02° par image et rotation progressive).
+- **Animation :** tracé segment par segment et évolution hypnotique (augmentation de $d$ de 0,02° par image et rotation progressive).
 - **Export :** image PNG de 2400 × 2400 pixels.
 
 ### Utilisation locale
